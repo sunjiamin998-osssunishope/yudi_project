@@ -1,0 +1,3 @@
+Smart Clothes Final STC89C52
+Version: 1.1.0
+Status: Integrated rain, keypad, stepper motor, and LCD1602 firmware

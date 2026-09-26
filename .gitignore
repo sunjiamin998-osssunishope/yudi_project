@@ -1,0 +1,25 @@
+# Build output and generated SDCC files
+/build/
+*.asm
+*.ihx
+*.hex
+*.lk
+*.lst
+*.map
+*.mem
+*.rel
+*.rst
+*.sym
+
+# Local experiments, downloaded toolchains, and hardware-test artifacts
+/@test/
+
+# Editor and operating-system state
+.vscode/.browse.VC.db*
+.vscode/ipch/
+.DS_Store
+Thumbs.db
+Desktop.ini
+.vscode/settings.json
+.vscode/launch.json
+.vscode/c_cpp_properties.json
