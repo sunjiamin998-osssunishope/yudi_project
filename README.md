@@ -208,5 +208,7 @@ P3.4       收回限位 NO（板载点阵 SER 也连接此脚）
 
 - `src/bh1750.c`、`src/i2c.c`、`src/weather.c` 和 `optional/` 中的代码不在默认编译列表中，也不属于本版本已验证的功能。
 - 默认晶振配置为 11.0592 MHz，参数在 `include/config.h`。
+- 光敏模块有独立测试固件，接 DO 到 P3.4 后按 [测试说明](examples/light_sensor/README.md) 编译烧录；此脚位在主固件中用作收回限位输入。
+- DHT11 也有独立测试固件，接 DATA 到 P2.5 后按 [测试说明](examples/dht11/README.md) 编译烧录；此脚位在主固件中用于 LCD1602 RW。
 - 更多接线细节见 [WIRING.md](WIRING.md)，参数说明见 [TUNING.md](TUNING.md)，烧录排错见 [BUILD_AND_FLASH.md](BUILD_AND_FLASH.md)。
 - `@test/` 和 `build/` 为本地测试及构建目录，已由 `.gitignore` 排除；从 GitHub 下载后按本 README 编译即可生成新的 HEX。
